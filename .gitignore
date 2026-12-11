@@ -1,0 +1,39 @@
+# Secrets & local config
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*
+service-account*.json
+bot-wallet.json
+
+# Data, logs, databases
+*.db
+*.db-wal
+*.db-shm
+*.sqlite*
+data/
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.test-data/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+
+# OS / misc
+nul
+Thumbs.db
+.DS_Store
